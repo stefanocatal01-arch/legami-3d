@@ -38,11 +38,10 @@ NEXT_PUBLIC_BASE_PATH=/legami-3d npm run build
 
 Il workflow `.github/workflows/deploy.yml` pubblica automaticamente `out/` a ogni push su `main`. Dopo il primo push, imposta in **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-La pagina sarà disponibile su:
+La pagina è online su:
 
-```text
-https://<utente>.github.io/legami-3d/legami/
-```
+- <https://stefanocatal01-arch.github.io/legami-3d/> (landing)
+- <https://stefanocatal01-arch.github.io/legami-3d/legami/> (simulatore)
 
 ## Comandi della scena
 
